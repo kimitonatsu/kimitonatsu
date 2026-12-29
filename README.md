@@ -1,11 +1,11 @@
-### Hi, I'm Bill
+I'm Bill. I study computer science at Johns Hopkins ('29) and make speech software.
 
-CS at Johns Hopkins ('29). Founder and lead engineer of [Moglearn](https://moglearn.com), a speed-first language-learning app with A1–B1 courses in 11 languages.
+**[Ciada](https://ciada.dev)** finds when every word and sound in a recording is spoken. It's the most accurate open-source forced aligner across languages, reads 1,000+ of them, and fits in 21 MB. Leaderboard result coming January 5.
 
-**[Pronunciada](https://github.com/moglearn/pronunciada)** is my open-source project: on-device pronunciation assessment for 10 languages, built on the ZIPA speech model. On recordings of real learners it is more accurate than every system it was tested against (Azure, OpenPronounce, Lingolix, TonePerfect and Chivox): significantly better in 119 of 163 comparisons and worse in none. It scores a sentence in about 50 ms on a laptop CPU.
+**[Pronunciada](https://pronunciada.dev)** scores pronunciation on the device in 35 languages. It beats Microsoft Azure on 64 of 84 tests and trails on none. Three language apps run on it.
 
-`pip install pronunciada` · [pronunciada.dev](https://pronunciada.dev) · [benchmarks](https://pronunciada.dev/benchmarks/)
+**[Moglearn](https://moglearn.com)** is my company. It's a faster way to learn a language.
 
-At Moglearn I build the AI systems end to end: LLM content pipelines, eval harnesses, low-latency voice agents, and GPU batch jobs on vLLM. Moglearn's code is private. I'm happy to walk through it.
+I also contribute to [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/pulls?q=is%3Apr+author%3Akimitonatsu).
 
-Looking for a summer 2027 internship in AI or software engineering. [LinkedIn](https://www.linkedin.com/in/bill-sun-214769325)
+Looking for a summer 2027 engineering internship. [LinkedIn](https://www.linkedin.com/in/bill-sun-214769325)
