@@ -1,8 +1,8 @@
 I'm Bill. I study computer science at Johns Hopkins ('29) and make speech software.
 
-**[Ciada](https://ciada.dev)** finds when every word and sound in a recording is spoken. It's the most accurate open-source forced aligner across languages, reads 1,000+ of them, and fits in 21 MB. Leaderboard result coming January 5.
+**[Ciada](https://ciada.dev)** finds when every word and sound in a recording is spoken. Version 0.1.0 ranked first on [FA-Bench](https://www.olewave.com/en/leaderboard/fa-bench) for English word timing (December 31, 2026). It reads 1,000+ languages and fits in 15 MB.
 
-**[Pronunciada](https://pronunciada.dev)** scores pronunciation on the device in 35 languages. It beats Microsoft Azure on 64 of 84 tests and trails on none. Three language apps run on it.
+**[Pronunciada](https://pronunciada.dev)** scores pronunciation on the device in 35 languages. It beats Microsoft Azure on 63 of 84 tests and trails on none. Three language apps run on it.
 
 **[Moglearn](https://moglearn.com)** is my company. It's a faster way to learn a language.
 
