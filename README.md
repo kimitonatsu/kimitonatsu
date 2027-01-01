@@ -1,6 +1,6 @@
 I'm Bill. I study computer science at Johns Hopkins ('29) and make speech software.
 
-**[Ciada](https://ciada.dev)** finds when every word and sound in a recording is spoken. Version 0.1.0 ranked #1 on [FA-Bench](https://www.olewave.com/en/leaderboard/fa-bench) for English word timing (December 31, 2026). It reads 1,000+ languages and fits in 15 MB.
+**[Ciada](https://ciada.dev)** finds when every word and sound in a recording is spoken. It ranked #1 on [FA-Bench](https://www.olewave.com/en/leaderboard/fa-bench) for English word timing (December 31, 2026, v0.1.0). It reads 1,000+ languages and fits in 15 MB.
 
 **[Pronunciada](https://pronunciada.dev)** scores pronunciation in 35 languages, right on the device. It's 122–0 in [benchmarks](https://pronunciada.dev/benchmarks/) against Microsoft Azure, Chivox, Lingolix, TonePerfect and OpenPronounce. Language learning apps use it.
 
